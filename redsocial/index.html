@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mundix | Tu mundo, tu chat</title>
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=Outfit:wght@300;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="orb-container">
+        <div class="orb" id="orb-1"></div>
+        <div class="orb" id="orb-2"></div>
+    </div>
+
+    <div class="glass-wrapper">
+        <header class="main-header">
+            <h1 class="logo-text">Mundix</h1>
+            <p class="tagline">tu mundo, tu chat.</p>
+        </header>
+
+        <div class="auth-container">
+            <div class="tabs">
+                <button id="btn-login" class="tab-btn active" onclick="switchTab('login')">Entrar</button>
+                <button id="btn-reg" class="tab-btn" onclick="switchTab('reg')">Unirse</button>
+            </div>
+
+            <div class="form-content">
+                <div id="login-section" class="form-group active-form">
+                    <input type="email" id="log-email" class="mundix-input" placeholder="Tu email">
+                    <input type="password" id="log-pass" class="mundix-input" placeholder="Contraseña">
+                    <button class="btn-action" onclick="signIn()">Iniciar Sesion</button>
+                </div>
+
+                <div id="reg-section" class="form-group">
+                    <input type="text" id="reg-user" class="mundix-input" placeholder="Usuario">
+                    <input type="email" id="reg-email" class="mundix-input" placeholder="Email">
+                    <input type="password" id="reg-pass" class="mundix-input" placeholder="Contraseña">
+                    <button class="btn-action" onclick="signUp()">Registrarse</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="app.js"></script>
+</body>
+</html>
